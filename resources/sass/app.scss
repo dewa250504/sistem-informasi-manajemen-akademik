@@ -1,0 +1,112 @@
+// Fonts
+@import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+/* =========================================
+   TAMBAHKAN KODE DARK MODE DI BAWAH INI
+   (CSS standar tetap valid di dalam file SCSS)
+   ========================================= */
+
+body, .card, .table, .form-control, .navbar, .sidebar {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* --- Dark Mode Styles --- */
+body.dark-mode {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+
+    .card {
+        background-color: #1e1e1e !important;
+        border-color: #333 !important;
+        color: #e0e0e0 !important;
+    }
+
+    .card-header {
+        background-color: #2c2c2c !important;
+        border-bottom-color: #333 !important;
+        color: #fff !important;
+    }
+    
+    .card-footer {
+        background-color: #2c2c2c !important;
+        border-top-color: #333 !important;
+    }
+
+    /* Tabel */
+    .table {
+        color: #e0e0e0 !important;
+        border-color: #333 !important;
+
+        thead th {
+            background-color: #2c2c2c !important;
+            border-color: #444 !important;
+            color: #fff !important;
+        }
+
+        td, th {
+            border-color: #444 !important;
+        }
+    }
+    
+    .table-hover tbody tr:hover {
+        color: #fff !important;
+        background-color: #333 !important;
+    }
+
+    /* Form Input */
+    .form-control, .form-select {
+        background-color: #2c2c2c !important;
+        border-color: #444 !important;
+        color: #fff !important;
+
+        &:focus {
+            background-color: #333 !important;
+            border-color: #666 !important;
+            color: #fff !important;
+        }
+        
+        &::placeholder {
+             color: #aaa !important;
+        }
+    }
+
+    /* Navbar */
+    .navbar-light {
+        background-color: #1a1a1a !important;
+        border-bottom: 1px solid #333;
+        
+        .navbar-brand, .nav-link {
+            color: #e0e0e0 !important;
+        }
+    }
+    
+    /* Tombol Tema di Login */
+    .theme-toggle-login .btn {
+        background-color: #333;
+        border-color: #555;
+        color: white;
+    }
+}
+
+/* Utility Class untuk Tombol Login */
+.theme-toggle-login {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    
+    .btn {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
